@@ -1,0 +1,30 @@
+#include<stdio.h>
+#include<math.h>
+int main()
+{
+    int i,j,n,n1,n2,a=0,count=0;
+    scanf("%d",&n);
+    n1=n;
+    n2=n;
+    i=1;
+    while(n2>0)
+    {
+    j=1;
+    while(n1>0)
+    {
+        int s=n%10;
+        count++;
+        int s2=n1/10;
+        n1=s2;
+    }
+    int s1=n2%10;
+    a=pow(s1,count)+a;
+    int s3=n2/10;
+    n2=s3;
+    }
+    printf("%d\n",a);
+if(n==a)
+printf("armstrong number");
+else
+printf("not armstrong number");
+}
