@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main()
+{
+    int i,n,n2,count=0;
+    scanf("%d %d",&n,&n2);
+    i=1;
+    while (n2>0)
+    {
+        int n1=n2%10;
+        if(n1==n)
+        count++;
+        n2=n2/10;
+    }
+    printf("%d",count);
+}
